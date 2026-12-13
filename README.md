@@ -1,16 +1,15 @@
-## Hi there 👋
+# Pay Calculator Australia
 
-<!--
-**Paycalculator23/Paycalculator23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to the official GitHub profile for [Pay Calculator](https://paycaculatorpro.com/), a free Australian take-home pay calculator for 2026–27.
 
-Here are some ideas to get you started:
+## What you can check
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Take-home pay after tax for weekly, fortnightly and monthly pay
+- Salary, tax, superannuation and Medicare levy estimates
+- 36 handy Australian money calculators, free with no sign-up
+
+## Start here
+
+Work out what actually lands in your bank account: https://paycaculatorpro.com/
+
+Estimates are for general information and planning, not personal financial or tax advice.
