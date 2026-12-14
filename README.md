@@ -14,14 +14,14 @@ Work out what actually lands in your bank account: https://paycaculatorpro.com/
 
 Estimates are for general information and planning, not personal financial or tax advice.
 
-## Calculator spotlight: Salary to Hourly
+## Calculator spotlight: Overtime Pay
 
-What does your salary really pay per hour?
+What is an overtime hour really worth after tax?
 
-**Hourly rate = annual salary ÷ (hours per week × weeks per year)**
+On a $35 base rate, time and a half pays $52.50 an hour and double time pays $70.00 — before tax. Six overtime hours a week at time and a half adds $315 gross, but only about $214 in take-home pay at 2026–27 resident rates.
 
-A $90,000 salary on a 38-hour week works out to $45.55 an hour. Enter the hours you actually work — not just your contracted hours — to see your true rate, and compare job offers, part-time roles and contract rates fairly.
+Your award or agreement sets the exact multipliers, so check which one covers you, then run your own numbers:
 
-Try it free: https://paycaculatorpro.com/salary-to-hourly-calculator
+Try it free: https://paycaculatorpro.com/overtime-calculator
 
 More Australian pay, tax and super calculators: https://paycaculatorpro.com/
