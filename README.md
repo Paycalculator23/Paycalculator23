@@ -14,14 +14,14 @@ Work out what actually lands in your bank account: https://paycaculatorpro.com/
 
 Estimates are for general information and planning, not personal financial or tax advice.
 
-## Calculator spotlight: Overtime Pay
+## Calculator spotlight: Part-Time Salary
 
-What is an overtime hour really worth after tax?
+Dropping to part-time? Your take-home falls by less than your hours.
 
-On a $35 base rate, time and a half pays $52.50 an hour and double time pays $70.00 — before tax. Six overtime hours a week at time and a half adds $315 gross, but only about $214 in take-home pay at 2026–27 resident rates.
+**Part-time salary = full-time salary × (your hours ÷ full-time hours)**
 
-Your award or agreement sets the exact multipliers, so check which one covers you, then run your own numbers:
+Three days a week (0.6 FTE) on a $90,000 full-time salary is $54,000 a year — about $1,784.23 a fortnight after tax in 2026–27. That is 65.63% of the full-time take-home for 60% of the hours, because tax rates are progressive.
 
-Try it free: https://paycaculatorpro.com/overtime-calculator
+Try it free: https://paycaculatorpro.com/part-time-salary-calculator/
 
 More Australian pay, tax and super calculators: https://paycaculatorpro.com/
