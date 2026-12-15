@@ -14,14 +14,14 @@ Work out what actually lands in your bank account: https://paycaculatorpro.com/
 
 Estimates are for general information and planning, not personal financial or tax advice.
 
-## Calculator spotlight: Biweekly Pay (USA)
+## Calculator spotlight: Salary Comparison (Australia)
 
-Every other Friday is the most common payday in the United States: 26 paychecks a year, not 24.
+The bigger number is not always the better job offer.
 
-**Biweekly gross = annual salary ÷ 26**
+A $105,000 package that includes super is worth less than $100,000 plus super: at the 12% super guarantee in 2026–27, the package is really a $93,750 salary, so take-home pay is $4,250 a year lower.
 
-On a $70,000 salary, each check is $2,692.31 gross. A single filer in a state with no income tax keeps about $2,244.44 of it in 2027 after federal tax, Social Security and Medicare.
+Hours matter too — $105,000 at 45-hour weeks pays $34.56 take-home per hour worked, against $37.49 for $95,000 at 38-hour weeks.
 
-Try it free: https://paycaculatorpro.com/us/biweekly-pay-calculator/
+Compare two offers after tax, super and hours, free: https://paycaculatorpro.com/salary-comparison-calculator/
 
-More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
+More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
