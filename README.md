@@ -1,6 +1,6 @@
 # Pay Calculator Australia
 
-Welcome to the official GitHub profile for [Pay Calculator](https://paycaculatorpro.com/), a free Australian take-home pay calculator for 2026–27.
+Welcome to the official GitHub profile for [Pay Calculator](https://paycaculatorpro.com/), a free Australian take-home pay calculator for 2026-27.
 
 ## What you can check
 
@@ -14,14 +14,14 @@ Work out what actually lands in your bank account: https://paycaculatorpro.com/
 
 Estimates are for general information and planning, not personal financial or tax advice.
 
-## Calculator spotlight: Part-Time Salary
+## Calculator spotlight: Biweekly Pay (USA)
 
-Dropping to part-time? Your take-home falls by less than your hours.
+Every other Friday is the most common payday in the United States: 26 paychecks a year, not 24.
 
-**Part-time salary = full-time salary × (your hours ÷ full-time hours)**
+**Biweekly gross = annual salary ÷ 26**
 
-Three days a week (0.6 FTE) on a $90,000 full-time salary is $54,000 a year — about $1,784.23 a fortnight after tax in 2026–27. That is 65.63% of the full-time take-home for 60% of the hours, because tax rates are progressive.
+On a $70,000 salary, each check is $2,692.31 gross. A single filer in a state with no income tax keeps about $2,244.44 of it in 2027 after federal tax, Social Security and Medicare.
 
-Try it free: https://paycaculatorpro.com/part-time-salary-calculator/
+Try it free: https://paycaculatorpro.com/us/biweekly-pay-calculator/
 
-More Australian pay, tax and super calculators: https://paycaculatorpro.com/
+More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
