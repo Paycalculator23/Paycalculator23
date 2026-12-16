@@ -14,12 +14,12 @@ Work out what actually lands in your bank account: https://paycaculatorpro.com/
 
 Estimates are for general information and planning, not personal financial or tax advice.
 
-## Calculator spotlight: Pay Raise (USA)
+## Calculator spotlight: Back Pay (Australia)
 
-A 5% raise sounds simple. What lands in your account is the real number.
+Underpaid by even a small amount? It adds up fast.
 
-On a $60,000 salary, a 5% raise is $3,000 before tax — but take-home pay rises by about $2,410.50 a year, or $92.71 per biweekly paycheck for a single filer in a no-income-tax state in 2027. You keep about 80% of the raise; the rest is federal tax and FICA.
+If you were paid $2 an hour too little on a 38-hour week for 26 weeks, that is $1,976 of back pay owed — plus about $237 of super on top. Back pay for an earlier financial year of $1,200 or more is a lump sum E payment, and the ATO can tax it as if it had been paid in the year it was earned. Underpaid wages can generally be claimed up to six years back.
 
-See what your raise is really worth per paycheck, free: https://paycaculatorpro.com/us/pay-raise-calculator/
+Work out what you are owed, free: https://paycaculatorpro.com/back-pay-calculator/
 
-More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
+More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
