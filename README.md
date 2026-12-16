@@ -14,14 +14,12 @@ Work out what actually lands in your bank account: https://paycaculatorpro.com/
 
 Estimates are for general information and planning, not personal financial or tax advice.
 
-## Calculator spotlight: Salary Comparison (Australia)
+## Calculator spotlight: Pay Raise (USA)
 
-The bigger number is not always the better job offer.
+A 5% raise sounds simple. What lands in your account is the real number.
 
-A $105,000 package that includes super is worth less than $100,000 plus super: at the 12% super guarantee in 2026–27, the package is really a $93,750 salary, so take-home pay is $4,250 a year lower.
+On a $60,000 salary, a 5% raise is $3,000 before tax — but take-home pay rises by about $2,410.50 a year, or $92.71 per biweekly paycheck for a single filer in a no-income-tax state in 2027. You keep about 80% of the raise; the rest is federal tax and FICA.
 
-Hours matter too — $105,000 at 45-hour weeks pays $34.56 take-home per hour worked, against $37.49 for $95,000 at 38-hour weeks.
+See what your raise is really worth per paycheck, free: https://paycaculatorpro.com/us/pay-raise-calculator/
 
-Compare two offers after tax, super and hours, free: https://paycaculatorpro.com/salary-comparison-calculator/
-
-More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
+More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
