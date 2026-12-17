@@ -1,6 +1,6 @@
 # Pay Calculator Australia
 
-Welcome to the official GitHub profile for [Pay Calculator](https://paycaculatorpro.com/), a free Australian take-home pay calculator for 2026–27.
+Welcome to the official GitHub profile for [Pay Calculator](https://paycaculatorpro.com/), a free Australian take-home pay calculator for 2026-27.
 
 ## What you can check
 
@@ -14,12 +14,12 @@ Work out what actually lands in your bank account: https://paycaculatorpro.com/
 
 Estimates are for general information and planning, not personal financial or tax advice.
 
-## Calculator spotlight: PTO Accrual (USA)
+## Calculator spotlight: Land Tax (Australia)
 
-15 days of PTO sounds simple. How fast it builds up is the part nobody checks.
+The same $800,000 of investment land is taxed completely differently depending on the state.
 
-15 days at 8 hours a day is 120 hours a year. Paid biweekly, that accrues at 4.62 hours per paycheck — and a 40-hour balance at $30 an hour is worth $1,200. Federal law does not require paid vacation, and whether unused PTO is paid out when you leave depends on your state and employer policy.
+In New South Wales and South Australia it is $0 — their thresholds are higher. In Victoria it is $3,450 a year, in Queensland $2,500, and in Tasmania $6,238. Land tax is charged on the land value alone, not the property price, and your own home is generally exempt.
 
-See how much PTO you earn each paycheck and what your balance is worth, free: https://paycaculatorpro.com/us/pto-calculator/
+Compare your land tax bill across all six states, free: https://paycaculatorpro.com/land-tax-calculator/
 
-More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
+More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
