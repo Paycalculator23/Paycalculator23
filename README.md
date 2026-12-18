@@ -1,25 +1,32 @@
 # Pay Calculator Australia
 
+
 Welcome to the official GitHub profile for [Pay Calculator](https://paycaculatorpro.com/), a free Australian take-home pay calculator for 2026-27.
 
+
 ## What you can check
+
 
 - Take-home pay after tax for weekly, fortnightly and monthly pay
 - Salary, tax, superannuation and Medicare levy estimates
 - 36 handy Australian money calculators, free with no sign-up
 
+
 ## Start here
+
 
 Work out what actually lands in your bank account: https://paycaculatorpro.com/
 
+
 Estimates are for general information and planning, not personal financial or tax advice.
 
-## Calculator spotlight: Land Tax (Australia)
 
-The same $800,000 of investment land is taxed completely differently depending on the state.
+## Calculator spotlight: Work Hours (USA)
 
-In New South Wales and South Australia it is $0 — their thresholds are higher. In Victoria it is $3,450 a year, in Queensland $2,500, and in Tasmania $6,238. Land tax is charged on the land value alone, not the property price, and your own home is generally exempt.
+Five 8.5-hour days are not a 40-hour week — and the extra hours are not paid at your base rate.
 
-Compare your land tax bill across all six states, free: https://paycaculatorpro.com/land-tax-calculator/
+That week is 42.5 hours. At $21 an hour, the 2.5 hours over 40 are paid at time and a half ($31.50), so the week pays $918.75 gross rather than $892.50. Overtime under the FLSA is counted per fixed seven-day workweek and cannot be averaged across two weeks: 30 hours one week and 50 the next still means 10 hours of overtime in the second week.
 
-More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
+Total your week day by day and turn it into pay, overtime included, free: https://paycaculatorpro.com/us/work-hours-calculator/
+
+More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
