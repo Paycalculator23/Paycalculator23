@@ -2,11 +2,14 @@
 
 
 
+
 Welcome to the official GitHub profile for [Pay Calculator](https://paycaculatorpro.com/), a free Australian take-home pay calculator for 2026-27.
 
 
 
+
 ## What you can check
+
 
 
 
@@ -16,7 +19,9 @@ Welcome to the official GitHub profile for [Pay Calculator](https://paycaculator
 
 
 
+
 ## Start here
+
 
 
 
@@ -24,16 +29,20 @@ Work out what actually lands in your bank account: https://paycaculatorpro.com/
 
 
 
+
 Estimates are for general information and planning, not personal financial or tax advice.
 
 
 
-## Calculator spotlight: Payroll Tax (Australia)
 
-Payroll tax is a state tax on an employer's wage bill — it never comes out of an employee's pay, and it only starts once total Australian wages pass a state threshold.
+## Calculator spotlight: Salary to Hourly (USA)
 
-The thresholds vary widely: the Northern Territory allows a $2.5 million deduction, the ACT $1.75 million and South Australia $1.5 million, while Victoria and Western Australia sit lowest at $1 million. Taxable wages are wider than salaries, too — employer super contributions, bonuses, fringe benefits and many contractor payments all count, and wages paid interstate still count towards the threshold.
+A $65,000 salary is $31.25 an hour — if you work 40-hour weeks.
 
-Compare the bill across all eight states and territories, free: https://paycaculatorpro.com/payroll-tax-calculator/
+A full-time US year is 2,080 paid hours: 40 hours a week for 52 weeks. Divide any salary by 2,080 to get its hourly wage. The shortcut: halve the salary and drop the thousands, so $50,000 is about $25 an hour (exactly $24.04).
 
-More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
+Hours change everything. The same $65,000 is $33.33 an hour at 37.5 hours a week, and $27.78 at 45. And $80,000 over regular 50-hour weeks is $30.77 an hour, not the $38.46 the 40-hour math suggests — worth knowing before comparing a salaried offer with an hourly one.
+
+Turn any salary into an hourly wage, free: https://paycaculatorpro.com/us/salary-to-hourly-calculator/
+
+More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
