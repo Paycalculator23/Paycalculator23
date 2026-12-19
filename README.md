@@ -35,14 +35,12 @@ Estimates are for general information and planning, not personal financial or ta
 
 
 
-## Calculator spotlight: Salary to Hourly (USA)
+## Calculator spotlight: $100,000 After Tax (Australia)
 
-A $65,000 salary is $31.25 an hour — if you work 40-hour weeks.
+A $100,000 salary in Australia is $77,480 in hand in 2026-27 — $2,980 a fortnight, $1,490 a week, $6,456.66 a month. Income tax is $20,520 and the Medicare levy $2,000, an average rate of 22.52%, while your marginal rate is 30%.
 
-A full-time US year is 2,080 paid hours: 40 hours a week for 52 weeks. Divide any salary by 2,080 to get its hourly wage. The shortcut: halve the salary and drop the thousands, so $50,000 is about $25 an hour (exactly $24.04).
+Two traps at this salary. With a HELP debt, the compulsory repayment is about $4,570.80 a year, taking take-home down to $72,909.20. And if the $100,000 is a package including super, the actual salary is $89,285.71 and take-home is $70,194.51 — $7,285.49 less than super on top. Always check which one an offer means.
 
-Hours change everything. The same $65,000 is $33.33 an hour at 37.5 hours a week, and $27.78 at 45. And $80,000 over regular 50-hour weeks is $30.77 an hour, not the $38.46 the 40-hour math suggests — worth knowing before comparing a salaried offer with an hourly one.
+Full breakdown, bracket by bracket: https://paycaculatorpro.com/salary/100000/
 
-Turn any salary into an hourly wage, free: https://paycaculatorpro.com/us/salary-to-hourly-calculator/
-
-More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
+More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
