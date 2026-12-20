@@ -35,14 +35,12 @@ Estimates are for general information and planning, not personal financial or ta
 
 
 
-## Calculator spotlight: Job Offer Comparison (USA)
+## Calculator spotlight: $80,000 After Tax (Australia)
 
-A higher salary is not always the better offer.
+An $80,000 salary in Australia is $63,880 in hand in 2026-27 — $2,456.92 a fortnight, $1,228.46 a week, $5,323.34 a month. Income tax is $14,520 and the Medicare levy $1,600, an average rate of 20.15%, while your marginal rate is 30%.
 
-An $80,000 job with a 4% 401(k) match is worth about $68,590.50 a year in take-home pay plus match — against $68,204.50 for an $84,000 job with no match. The "smaller" salary wins.
+Two traps at this salary. With a HELP debt, the compulsory repayment is about $1,570.80 a year, taking take-home down to $62,309.20. And if the $80,000 is a package including super, the actual salary is $71,428.57 and take-home is $58,051.61 — $5,828.39 less than super on top. Always check which one an offer means.
 
-Beyond the salary line: a health premium of $150 vs $450 a month is a $3,600 swing a year; a match you lose by leaving in year two is worth less than it looks; ten extra PTO days is about 4% more pay per hour worked; and some states take paid-leave premiums from wages.
+Full breakdown, bracket by bracket: https://paycaculatorpro.com/salary/80000/
 
-Compare two offers, two salaries, two states, free: https://paycaculatorpro.com/us/salary-comparison-calculator/
-
-More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
+More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
