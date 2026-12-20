@@ -35,12 +35,14 @@ Estimates are for general information and planning, not personal financial or ta
 
 
 
-## Calculator spotlight: $100,000 After Tax (Australia)
+## Calculator spotlight: Job Offer Comparison (USA)
 
-A $100,000 salary in Australia is $77,480 in hand in 2026-27 — $2,980 a fortnight, $1,490 a week, $6,456.66 a month. Income tax is $20,520 and the Medicare levy $2,000, an average rate of 22.52%, while your marginal rate is 30%.
+A higher salary is not always the better offer.
 
-Two traps at this salary. With a HELP debt, the compulsory repayment is about $4,570.80 a year, taking take-home down to $72,909.20. And if the $100,000 is a package including super, the actual salary is $89,285.71 and take-home is $70,194.51 — $7,285.49 less than super on top. Always check which one an offer means.
+An $80,000 job with a 4% 401(k) match is worth about $68,590.50 a year in take-home pay plus match — against $68,204.50 for an $84,000 job with no match. The "smaller" salary wins.
 
-Full breakdown, bracket by bracket: https://paycaculatorpro.com/salary/100000/
+Beyond the salary line: a health premium of $150 vs $450 a month is a $3,600 swing a year; a match you lose by leaving in year two is worth less than it looks; ten extra PTO days is about 4% more pay per hour worked; and some states take paid-leave premiums from wages.
 
-More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
+Compare two offers, two salaries, two states, free: https://paycaculatorpro.com/us/salary-comparison-calculator/
+
+More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
