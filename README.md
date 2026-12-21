@@ -35,12 +35,14 @@ Estimates are for general information and planning, not personal financial or ta
 
 
 
-## Calculator spotlight: $80,000 After Tax (Australia)
+## Calculator spotlight: Annual Pay (USA)
 
-An $80,000 salary in Australia is $63,880 in hand in 2026-27 — $2,456.92 a fortnight, $1,228.46 a week, $5,323.34 a month. Income tax is $14,520 and the Medicare levy $1,600, an average rate of 20.15%, while your marginal rate is 30%.
+The yearly view is the clearest way to see where your salary goes.
 
-Two traps at this salary. With a HELP debt, the compulsory repayment is about $1,570.80 a year, taking take-home down to $62,309.20. And if the $80,000 is a package including super, the actual salary is $71,428.57 and take-home is $58,051.61 — $5,828.39 less than super on top. Always check which one an offer means.
+A single filer on $75,000 in a state with no wage tax keeps about $61,873 in 2027 — after $7,389.50 of federal income tax, $4,650 of Social Security and $1,087.50 of Medicare. That is 82.5% of gross pay kept.
 
-Full breakdown, bracket by bracket: https://paycaculatorpro.com/salary/80000/
+The share you keep falls as pay rises: 85.3% at $45,000, 77.9% at $120,000, 73.4% at $250,000, because higher slices of income meet higher federal rates while Social Security stops at the yearly wage base.
 
-More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
+See your salary after tax for the whole year, free: https://paycaculatorpro.com/us/annual-pay-calculator/
+
+More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
