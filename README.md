@@ -35,12 +35,14 @@ Estimates are for general information and planning, not personal financial or ta
 
 
 
-## Calculator spotlight: Long Service Leave in NSW (Australia)
+## Calculator spotlight: $85,000 After Tax (USA)
 
-Ten years with the same NSW employer earns 8.67 weeks of paid long service leave — about $13,000 on ordinary pay of $1,500 a week. Each further five years adds another month: 13 weeks at 15 years, 17.33 weeks at 20 years.
+On an $85,000 salary in 2027, a single filer keeps about $68,908 a year in a state with no income tax — after $9,589.50 of federal income tax and $6,502.50 of FICA. That is $2,650.31 every two weeks, or $5,742.33 a month.
 
-The part people miss: between 5 and 10 years, pro-rata leave can still be paid when the job ends — for example if the employer ends it other than for serious and wilful misconduct, or you resign because of illness or pressing necessity. At 8 years that is 6.93 weeks, about $10,400 at $1,500 a week. A plain resignation before 10 years does not qualify.
+Filing status changes the picture: married filing jointly keeps $72,793.50, and head of household keeps $71,653.50 on the same salary.
 
-Work out your weeks and payout: https://paycaculatorpro.com/long-service-leave-calculator/nsw/
+Putting 6% into a 401(k) moves $5,100 a year into retirement savings but lowers take-home pay by only $3,978, because the deferral escapes 22% federal income tax.
 
-More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
+See your salary after tax, free: https://paycaculatorpro.com/us/salary/85000/
+
+More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
