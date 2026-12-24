@@ -35,14 +35,14 @@ Estimates are for general information and planning, not personal financial or ta
 
 
 
-## Calculator spotlight: $75,000 After Tax (USA)
+## Calculator spotlight: Long Service Leave in Western Australia
 
-A $75,000 salary crosses into the 22% bracket — but only the top slice is taxed at 22%.
+In WA, long service leave is 8 2/3 weeks after 10 years of continuous employment, then 4 1/3 weeks for each further 5 years.
 
-On $75,000 in 2027, a single filer keeps about $61,873 a year in a state with no income tax — after $7,389.50 of federal income tax and $5,737.50 of FICA. That is $2,379.73 every two weeks, or $5,156.08 a month. The effective federal rate is 9.85%, even though the top bracket reached is 22%.
+You do not have to wait the full 10 years to be paid something. After 7 years, a pro-rata amount is paid when the job ends for any reason except dismissal for serious misconduct. On ordinary pay of $1,500 a week, 7 years pays 6.07 weeks (about $9,100), 10 years pays 8.67 weeks (about $13,000), and 15 years pays 13 weeks (about $19,500).
 
-Filing status changes the picture: married filing jointly keeps $64,758.50, and head of household keeps $63,618.50 on the same salary.
+The rules come from the Long Service Leave Act 1958 (WA), section 8 — an award or enterprise agreement can give you more.
 
-See your salary after tax, free: https://paycaculatorpro.com/us/salary/75000/
+Work out your weeks and payout: https://paycaculatorpro.com/long-service-leave-calculator/wa/
 
-More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
+More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
