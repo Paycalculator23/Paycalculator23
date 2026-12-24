@@ -35,12 +35,14 @@ Estimates are for general information and planning, not personal financial or ta
 
 
 
-## Calculator spotlight: Long Service Leave in Victoria (Australia)
+## Calculator spotlight: $75,000 After Tax (USA)
 
-Victoria is the most generous state to leave a job in: after 7 years with the same employer, long service leave is paid out whenever the job ends — resignation, dismissal, redundancy or death.
+A $75,000 salary crosses into the 22% bracket — but only the top slice is taxed at 22%.
 
-Leave builds at 1 week for every 60 weeks of service, about 0.867 of a week a year. At 7 years that is 6.07 weeks, about $9,100 on ordinary pay of $1,500 a week. At 10 years it is 8.67 weeks, about $13,000, and at 20 years 17.33 weeks, about $26,000. Before 7 years, nothing is paid.
+On $75,000 in 2027, a single filer keeps about $61,873 a year in a state with no income tax — after $7,389.50 of federal income tax and $5,737.50 of FICA. That is $2,379.73 every two weeks, or $5,156.08 a month. The effective federal rate is 9.85%, even though the top bracket reached is 22%.
 
-Work out your weeks and payout: https://paycaculatorpro.com/long-service-leave-calculator/vic/
+Filing status changes the picture: married filing jointly keeps $64,758.50, and head of household keeps $63,618.50 on the same salary.
 
-More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
+See your salary after tax, free: https://paycaculatorpro.com/us/salary/75000/
+
+More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
