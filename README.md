@@ -35,12 +35,14 @@ Estimates are for general information and planning, not personal financial or ta
 
 
 
-## Calculator spotlight: Land Tax in Tasmania
+## Calculator spotlight: $105,000 After Tax (USA)
 
-In Tasmania, no land tax is payable on a total taxable land value below $125,000 — and your home is exempt.
+A $105,000 salary reaches the 22% bracket — but the effective federal rate is only 13.32%.
 
-Above that, the scale is $50 plus 0.45% of the value over $125,000 up to $500,000, then $1,738 plus 1.5% of the value over $500,000. On $500,000 of land an individual pays $1,738 a year, on $1,000,000 it is $9,238, and on $1,500,000 it is $16,738. It is the combined land value that counts, not the property price.
+On $105,000 in 2027, a single filer keeps about $82,978 a year in a state with no income tax — after $13,989.50 of federal income tax and $8,032.50 of FICA. That is $3,191.46 every two weeks, or $6,914.83 a month.
 
-Work out your Tasmania land tax: https://paycaculatorpro.com/land-tax-calculator/tas/
+Filing status changes the picture: married filing jointly keeps $88,863.50, and head of household keeps $86,681 on the same salary.
 
-More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
+See your salary after tax, free: https://paycaculatorpro.com/us/salary/105000/
+
+More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
