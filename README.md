@@ -14,17 +14,15 @@ Work out what actually lands in your bank account: https://paycaculatorpro.com/
 
 Estimates are for general information and planning, not personal financial or tax advice.
 
-## Calculator spotlight: $115,000 After Tax (USA)
+## Calculator spotlight: $105,000 After Tax (Australia)
 
-A $115,000 salary sits in the 22% bracket — but the effective federal rate is only 14.08%.
+Crossing six figures does not mean losing most of it: on $105,000, the average rate is 22.97%.
 
-On $115,000 in 2027, a single filer keeps about $90,013 a year in a state with no income tax — after $16,189.50 of federal income tax and $8,797.50 of FICA. That is $3,462.04 every two weeks, or $7,501.08 a month.
+In 2026-27, an Australian resident claiming the tax-free threshold with no study loan keeps about $80,880 a year — after $24,120 of tax and Medicare levy. That is $3,110.77 every fortnight, or $6,740 a month, with 77.03% of gross staying in hand. The marginal rate on the next dollar is 30% before Medicare, and your employer adds $12,600 super on top.
 
-Filing status changes the picture: married filing jointly keeps $96,898.50, and head of household keeps $93,716 on the same salary. Deferring 6% into a 401(k) saves $6,900 while take-home falls by only $5,382.
+See your salary after tax, free: https://paycaculatorpro.com/salary/105000/
 
-See your salary after tax, free: https://paycaculatorpro.com/us/salary/115000/
-
-More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
+More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
 
 ### Fortnightly pay in Australia: what actually lands in your account
 
