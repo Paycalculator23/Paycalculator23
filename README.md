@@ -14,15 +14,17 @@ Work out what actually lands in your bank account: https://paycaculatorpro.com/
 
 Estimates are for general information and planning, not personal financial or tax advice.
 
-## Calculator spotlight: $180,000 After Tax (Australia)
+## Calculator spotlight: $180,000 After Tax (USA)
 
-$10,000 below the 45% bracket — and the average rate is 28.48%, not 37%.
+A $180,000 salary sits in the 24% bracket — but the effective federal rate is only 17.54%.
 
-In 2026–27, an Australian resident claiming the tax-free threshold with no study loan keeps about $128,730 a year — after $51,270 of tax and Medicare levy. That is $4,951.16 every fortnight, or $10,727.50 a month, with 71.52% of gross staying in hand. Your employer adds $21,600 super on top.
+On $180,000 in 2027, a single filer keeps about $134,655 a year in a state with no income tax — after $31,575 of federal income tax and $13,770 of FICA. That is $5,179.04 every two weeks, or $11,221.25 a month.
 
-See your salary after tax, free: https://paycaculatorpro.com/salary/180000/
+Filing status changes the picture: married filing jointly keeps $144,851, and head of household keeps $138,524 on the same salary. Deferring 6% into a 401(k) saves $10,800 while take-home falls by only $8,208.
 
-More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
+See your salary after tax, free: https://paycaculatorpro.com/us/salary/180000/
+
+More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
 
 ### Fortnightly pay in Australia: what actually lands in your account
 
