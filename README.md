@@ -14,17 +14,17 @@ Work out what actually lands in your bank account: https://paycaculatorpro.com/
 
 Estimates are for general information and planning, not personal financial or tax advice.
 
-## Calculator spotlight: $225,000 After Tax (USA)
+## Calculator spotlight: $300,000 After Tax (Australia)
 
-A $225,000 salary technically reaches the 32% bracket — by exactly $75.
+In the 45% bracket — but the average rate is 35.62%, not 45%.
 
-On $225,000 in 2027, a single filer keeps about $167,208.90 a year in a state with no income tax — after $42,381 of federal income tax and $15,410.10 of FICA. That is $6,431.11 every two weeks, or $13,934.07 a month, and the effective federal rate is 18.84%.
+In 2026–27, an Australian resident claiming the tax-free threshold with no study loan keeps about $193,130 a year — after $106,870 of tax and Medicare levy. That is $7,428.07 every fortnight, or $16,094.17 a month, with 64.38% of gross staying in hand. Your employer adds $36,000 super on top.
 
-Filing status changes the picture: married filing jointly keeps $178,310.90, and head of household keeps $171,083.90 on the same salary.
+The 45% rate applies only to the $110,000 above $190,000; the rest is taxed at 0%, 15%, 30% and 37%.
 
-See your salary after tax, free: https://paycaculatorpro.com/us/salary/225000/
+See your salary after tax, free: https://paycaculatorpro.com/salary/300000/
 
-More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
+More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
 
 ### Fortnightly pay in Australia: what actually lands in your account
 
