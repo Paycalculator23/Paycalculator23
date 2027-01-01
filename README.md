@@ -14,18 +14,6 @@ Work out what actually lands in your bank account: https://paycaculatorpro.com/
 
 Estimates are for general information and planning, not personal financial or tax advice.
 
-## Calculator spotlight: $300,000 After Tax (Australia)
-
-In the 45% bracket — but the average rate is 35.62%, not 45%.
-
-In 2026–27, an Australian resident claiming the tax-free threshold with no study loan keeps about $193,130 a year — after $106,870 of tax and Medicare levy. That is $7,428.07 every fortnight, or $16,094.17 a month, with 64.38% of gross staying in hand. Your employer adds $36,000 super on top.
-
-The 45% rate applies only to the $110,000 above $190,000; the rest is taxed at 0%, 15%, 30% and 37%.
-
-See your salary after tax, free: https://paycaculatorpro.com/salary/300000/
-
-More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
-
 ### Fortnightly pay in Australia: what actually lands in your account
 
 Fortnightly is Australia's most common pay cycle — 26 pays a year, not 24. On 2026-27 rates, a $3,000 fortnight works out to about $1,442.69 in hand, or $72.13 an hour gross. The same salary paid monthly would be a different amount each month.
@@ -35,3 +23,14 @@ Two things worth knowing: fortnightly withholding is always an even number of do
 Work out your fortnightly take-home pay: https://paycaculatorpro.com/fortnightly-pay-calculator/
 
 Main site: https://paycaculatorpro.com/
+
+## Calculator spotlight: $41 an Hour (USA)
+
+$41 an hour full-time is $85,280 a year before tax — and about $69,104.98 after federal income tax, Social Security and Medicare for a single filer in 2027 in a state with no income tax.
+
+That is $2,657.88 every two weeks, or $33.22 kept for every hour worked. At 30 hours a week take-home is $53,639.86; at 45 hours with time-and-a-half overtime ($61.50 an hour), gross reaches $101,270 and take-home $80,353.95.
+
+Turn any hourly rate into yearly pay, free: https://paycaculatorpro.com/us/hourly-rate/41/
+
+More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
+
