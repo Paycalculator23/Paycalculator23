@@ -25,12 +25,12 @@ Work out your fortnightly take-home pay: https://paycaculatorpro.com/fortnightly
 Main site: https://paycaculatorpro.com/
 
 
-## Calculator spotlight: $30,000 Salary After Tax (Australia)
+## Calculator spotlight: $44 an Hour (USA)
 
-A $30,000 salary in Australia leaves about $28,731.10 in hand in 2026–27 for a resident claiming the tax-free threshold with no study loan — $1,105.05 every fortnight, or $552.51 a week.
+$44 an hour full-time is $91,520 a year before tax — and about $73,494.82 after federal income tax, Social Security and Medicare for a single filer in 2027 in a state with no income tax.
 
-Tax and a reduced Medicare levy take just $1,268.90, an average rate of 4.23%, helped by the full $700 low income tax offset. Your employer adds $3,600 super on top.
+That is $2,826.72 every two weeks, or $35.33 kept for every hour worked. At 30 hours a week take-home is $57,398.74; at 45 hours with time-and-a-half overtime ($66 an hour), gross reaches $108,680 and take-home $85,566.88.
 
-See any salary after tax, free: https://paycaculatorpro.com/salary/30000/
+Turn any hourly rate into yearly pay, free: https://paycaculatorpro.com/us/hourly-rate/44/
 
-More Australian and US pay, tax and paycheck calculators: https://paycaculatorpro.com/
+More US and Australian pay, tax and paycheck calculators: https://paycaculatorpro.com/
